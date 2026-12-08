@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #e5f3ff;
+            text-align: center;
+        }
+
+        nav, footer {
+            background: #3976a8;
+            color: white;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #3976a8;
+            margin: 40px;
+        }
+
+        .details {
+            background: white;
+            padding: 20px;
+            margin: auto;
+            width: 70%;
+            border-radius: 10px;
+            line-height: 2;
+        }
+
+        .student {
+            font-size: 90px;
+            margin: 40px;
+        }
+
+        a {
+            color: #28669c;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>MY PORTFOLIO</h2>
+    </nav>
+
+    <h1>Welcome to My Portfolio</h1>
+
+    <div class="details">
+        <p>Name:Abinaya</p>
+        <p>Roll No: 12345</p>
+        <p>Class: II B.Sc CS & AI</p>
+        <p>College: SDNB VAISHNAV COLLEGE</p>
+    </div>
+
+    <div class="student">👨🏻‍🎓📖</div>
+
+    <a href="#" onclick="showMarks(event)">
+        Academic Details
+    </a>
+
+    <footer>
+        Student Portfolio
+    </footer>
+
+    <script>
+
+        function showMarks(event) {
+            event.preventDefault();
+
+            let page = window.open("", "_blank");
+
+            if (!page) {
+                alert("Allow pop-ups in browser");
+                return;
+            }
+
+            page.document.write(`
+                <html>
+                <head>
+                    <title>Academic Details</title>
+                    <style>
+                        body {
+                            background: #e5f3ff;
+                            font-family: Arial;
+                            text-align: center;
+                        }
+
+                        h1 { color: #3976a8; }
+
+                        table {
+                            margin: auto;
+                            border-collapse: collapse;
+                            background: white;
+                            width: 85%;
+                        }
+
+                        th, td {
+                            border: 1px solid #3976a8;
+                            padding: 15px;
+                        }
+
+                        th {
+                            background: #3976a8;
+                            color: white;
+                        }
+
+                        footer {
+                            background: #3976a8;
+                            color: white;
+                            padding: 20px;
+                            margin-top: 50px;
+                        }
+                    </style>
+                </head>
+
+                <body>
+
+                    <h1>ACADEMIC DETAILS</h1>
+
+                    <h2>MARKS REPORT</h2>
+
+                    <table>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Subject</th>
+                            <th>Semester</th>
+                            <th>Marks</th>
+                        </tr>
+
+                        <tr>
+                            <td>1</td>
+                            <td>Python</td>
+                            <td>II</td>
+                            <td>85</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>DBMS</td>
+                            <td>II</td>
+                            <td>90</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Statistics</td>
+                            <td>II</td>
+                            <td>87</td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td>Java</td>
+                            <td>II</td>
+                            <td>88</td>
+                        </tr>
+                    </table>
+
+                    <footer>Student Portfolio</footer>
+
+                </body>
+                </html>
+            `);
+
+            page.document.close();
+        }
+
+    </script>
+
+</body>
+</html>
